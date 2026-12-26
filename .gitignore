@@ -1,0 +1,8 @@
+*.sfc
+*.smc
+*.sav
+*.srm
+*.mss
+*.state
+release/
+.DS_Store
